@@ -1,0 +1,7 @@
+{
+  "name": "VocalGuard AI - Multilingual Detection API",
+  "description": "A production-ready voice detection system that classifies audio as AI-generated or Human with deep acoustic analysis and multilingual support for Tamil, English, Hindi, Malayalam, and Telugu.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
